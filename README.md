@@ -129,4 +129,4 @@ Autor
 
 Matthias Stenzig  
 B.Eng. Wirtschaftsingenieurwesen Facility Management  
-[LinkedIn-Profil] · [GitHub-Profil]
+https://www.linkedin.com/in/matthias-stenzig-07334810b/ · https://github.com/mstenzig
